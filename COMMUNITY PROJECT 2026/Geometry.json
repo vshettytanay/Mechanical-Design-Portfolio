@@ -1,0 +1,5435 @@
+{
+  "source": "FINAL PIECE OF ART",
+  "units": "mm",
+  "bounds_order": "minimum XYZ then maximum XYZ",
+  "assembly_bounds_mm": [
+    [
+      -180.0,
+      -180.0,
+      -1200.0
+    ],
+    [
+      319.0,
+      180.0,
+      303.0
+    ]
+  ],
+  "parameters": {
+    "HoodRadius": "180.00 mm",
+    "CupRadius": "70.00 mm",
+    "CupHeight": "155.00 mm",
+    "FunnelRadius": "130.00 mm",
+    "ThroatRadius": "20.00 mm",
+    "PostLength": "1500.00 mm",
+    "PostRadius": "16.00 mm",
+    "VaneWidth": "90.00 mm",
+    "VaneThickness": "2.00 mm",
+    "LightRadius": "16.00 mm",
+    "SheetGauge": "0.70 mm",
+    "VentDiameter": "3.00 mm",
+    "DrainRadius": "25.00 mm",
+    "ModuleWidth": "280 mm",
+    "ModuleDepth": "180 mm"
+  },
+  "occurrences": [
+    {
+      "id": 1,
+      "component": "01 Mast",
+      "budget": [
+        "B01"
+      ],
+      "assembly_bounds_mm": [
+        [
+          202.0,
+          -18.0,
+          -1200.0
+        ],
+        [
+          238.0,
+          18.0,
+          303.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Post OD 32 x 2",
+          "local_bounds_mm": [
+            [
+              -16.0,
+              -1500.0,
+              -16.0
+            ],
+            [
+              16.0,
+              0.0,
+              16.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              204.0,
+              -16.0,
+              -1200.0
+            ],
+            [
+              236.0,
+              16.0,
+              300.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Weather cap",
+          "local_bounds_mm": [
+            [
+              -18.0,
+              0.0,
+              -18.0
+            ],
+            [
+              18.0,
+              3.0,
+              18.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              202.0,
+              -18.0,
+              300.0
+            ],
+            [
+              238.0,
+              18.0,
+              303.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "component": "02 Canopy clamp",
+      "budget": [
+        "B02"
+      ],
+      "assembly_bounds_mm": [
+        [
+          198.0,
+          -24.0,
+          171.0
+        ],
+        [
+          242.0,
+          24.0,
+          243.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "R4 Long upper collar",
+          "local_bounds_mm": [
+            [
+              -22.0,
+              -24.0,
+              -38.0
+            ],
+            [
+              22.0,
+              24.0,
+              34.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              198.0,
+              -24.0,
+              171.0
+            ],
+            [
+              242.0,
+              24.0,
+              243.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "component": "Canopy M6 set screw",
+      "budget": [
+        "B02"
+      ],
+      "assembly_bounds_mm": [
+        [
+          217.0,
+          -24.0,
+          223.0
+        ],
+        [
+          223.0,
+          -16.0,
+          229.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Canopy M6 set screw",
+          "local_bounds_mm": [
+            [
+              -3.0,
+              0.0,
+              -3.0
+            ],
+            [
+              3.0,
+              8.0,
+              3.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              217.0,
+              -24.0,
+              223.0
+            ],
+            [
+              223.0,
+              -16.0,
+              229.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "component": "Canopy bolt head",
+      "budget": [
+        "B02"
+      ],
+      "assembly_bounds_mm": [
+        [
+          215.0,
+          -29.0,
+          221.0
+        ],
+        [
+          225.0,
+          -24.0,
+          231.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Canopy bolt head",
+          "local_bounds_mm": [
+            [
+              -5.0,
+              0.0,
+              -5.0
+            ],
+            [
+              5.0,
+              5.0,
+              5.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              215.0,
+              -29.0,
+              221.0
+            ],
+            [
+              225.0,
+              -24.0,
+              231.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "component": "Upper rail - braced box section",
+      "budget": [
+        "B03"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -40.0,
+          -12.5,
+          221.0
+        ],
+        [
+          198.0,
+          12.5,
+          241.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "R4 Upper beam",
+          "local_bounds_mm": [
+            [
+              -12.5,
+              -5.0,
+              -28.0
+            ],
+            [
+              12.5,
+              15.0,
+              210.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -40.0,
+              -12.5,
+              221.0
+            ],
+            [
+              198.0,
+              12.5,
+              241.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "component": "03 Funnel clamp",
+      "budget": [
+        "B02"
+      ],
+      "assembly_bounds_mm": [
+        [
+          198.0,
+          -24.0,
+          -62.0
+        ],
+        [
+          242.0,
+          24.0,
+          17.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Extended clamp | 32.4 bore",
+          "local_bounds_mm": [
+            [
+              -22.0,
+              -24.0,
+              -45.0
+            ],
+            [
+              22.0,
+              24.0,
+              34.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              198.0,
+              -24.0,
+              -62.0
+            ],
+            [
+              242.0,
+              24.0,
+              17.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "component": "Funnel M6 set screw",
+      "budget": [
+        "B02"
+      ],
+      "assembly_bounds_mm": [
+        [
+          217.0,
+          -24.0,
+          -3.0
+        ],
+        [
+          223.0,
+          -16.0,
+          3.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Funnel M6 set screw",
+          "local_bounds_mm": [
+            [
+              -3.0,
+              0.0,
+              -3.0
+            ],
+            [
+              3.0,
+              8.0,
+              3.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              217.0,
+              -24.0,
+              -3.0
+            ],
+            [
+              223.0,
+              -16.0,
+              3.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "component": "Funnel bolt head",
+      "budget": [
+        "B02"
+      ],
+      "assembly_bounds_mm": [
+        [
+          215.0,
+          -29.0,
+          -5.0
+        ],
+        [
+          225.0,
+          -24.0,
+          5.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Funnel bolt head",
+          "local_bounds_mm": [
+            [
+              -5.0,
+              0.0,
+              -5.0
+            ],
+            [
+              5.0,
+              5.0,
+              5.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              215.0,
+              -29.0,
+              -5.0
+            ],
+            [
+              225.0,
+              -24.0,
+              5.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "component": "Funnel rail - under rim",
+      "budget": [
+        "B03"
+      ],
+      "assembly_bounds_mm": [
+        [
+          125.0,
+          -13.0,
+          -34.0
+        ],
+        [
+          198.0,
+          13.0,
+          -14.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Rail with tab fillets",
+          "local_bounds_mm": [
+            [
+              -13.0,
+              -34.0,
+              -10.0
+            ],
+            [
+              13.0,
+              -14.0,
+              63.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              125.0,
+              -13.0,
+              -34.0
+            ],
+            [
+              198.0,
+              13.0,
+              -14.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "component": "Rim bracket gusset - R3",
+      "budget": [
+        "B03"
+      ],
+      "assembly_bounds_mm": [
+        [
+          128.0,
+          -2.0,
+          -60.0
+        ],
+        [
+          198.0,
+          2.0,
+          -34.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Gusset | 70 x 26 x 4",
+          "local_bounds_mm": [
+            [
+              128.0,
+              -60.0,
+              0.0
+            ],
+            [
+              198.0,
+              -34.0,
+              4.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              128.0,
+              -2.0,
+              -60.0
+            ],
+            [
+              198.0,
+              2.0,
+              -34.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "component": "04 Funnel seat - stepped cradle",
+      "budget": [
+        "B04"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -144.0,
+          -144.0,
+          -14.0
+        ],
+        [
+          178.0,
+          144.0,
+          4.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Cradle and integral rail tab",
+          "local_bounds_mm": [
+            [
+              -144.0,
+              -14.0,
+              -144.0
+            ],
+            [
+              178.0,
+              4.0,
+              144.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -144.0,
+              -144.0,
+              -14.0
+            ],
+            [
+              178.0,
+              144.0,
+              4.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "component": "05 Straight funnel",
+      "budget": [
+        "B09"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -140.0,
+          -140.0,
+          -110.0
+        ],
+        [
+          140.0,
+          140.0,
+          3.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Open tapered shell",
+          "local_bounds_mm": [
+            [
+              -130.98995,
+              -110.0,
+              -130.98995
+            ],
+            [
+              130.98995,
+              0.0,
+              130.98995
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -130.98995,
+              -130.98995,
+              -110.0
+            ],
+            [
+              130.98995,
+              130.98995,
+              0.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Bearing flange | OD 280",
+          "local_bounds_mm": [
+            [
+              -140.0,
+              0.0,
+              -140.0
+            ],
+            [
+              140.0,
+              3.0,
+              140.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -140.0,
+              -140.0,
+              0.0
+            ],
+            [
+              140.0,
+              140.0,
+              3.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "component": "06 Through spout",
+      "budget": [
+        "B09"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -32.0,
+          -32.0,
+          -170.0
+        ],
+        [
+          32.0,
+          32.0,
+          -110.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Drop tube",
+          "local_bounds_mm": [
+            [
+              -22.0,
+              -35.0,
+              -22.0
+            ],
+            [
+              22.0,
+              25.0,
+              22.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -22.0,
+              -22.0,
+              -170.0
+            ],
+            [
+              22.0,
+              22.0,
+              -110.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Lower retaining flange",
+          "local_bounds_mm": [
+            [
+              -32.0,
+              -12.0,
+              -32.0
+            ],
+            [
+              32.0,
+              -6.0,
+              32.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -32.0,
+              -32.0,
+              -147.0
+            ],
+            [
+              32.0,
+              32.0,
+              -141.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "component": "07 Orange locking collar",
+      "budget": [
+        "B09"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -32.0,
+          -32.0,
+          -135.0
+        ],
+        [
+          32.0,
+          32.0,
+          -119.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Spacer ring",
+          "local_bounds_mm": [
+            [
+              -32.0,
+              2.0,
+              -32.0
+            ],
+            [
+              32.0,
+              16.0,
+              32.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -32.0,
+              -32.0,
+              -133.0
+            ],
+            [
+              32.0,
+              32.0,
+              -119.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Compression washer",
+          "local_bounds_mm": [
+            [
+              -32.0,
+              0.0,
+              -32.0
+            ],
+            [
+              32.0,
+              2.0,
+              32.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -32.0,
+              -32.0,
+              -135.0
+            ],
+            [
+              32.0,
+              32.0,
+              -133.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "component": "08 Fixed collector lid",
+      "budget": [
+        "B10"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -73.0,
+          -73.0,
+          -152.0
+        ],
+        [
+          73.0,
+          73.0,
+          -135.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Cap and skirt",
+          "local_bounds_mm": [
+            [
+              -73.0,
+              -17.0,
+              -73.0
+            ],
+            [
+              73.0,
+              0.0,
+              73.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -73.0,
+              -73.0,
+              -152.0
+            ],
+            [
+              73.0,
+              73.0,
+              -135.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "component": "09 Removable collection cup",
+      "budget": [
+        "B10"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -70.0,
+          -70.0,
+          -290.0
+        ],
+        [
+          70.0,
+          70.0,
+          -141.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Cup with open drain",
+          "local_bounds_mm": [
+            [
+              -70.0,
+              -155.0,
+              -70.0
+            ],
+            [
+              70.0,
+              -6.0,
+              70.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -70.0,
+              -70.0,
+              -290.0
+            ],
+            [
+              70.0,
+              70.0,
+              -141.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Drain screen envelope",
+          "local_bounds_mm": [
+            [
+              -25.0,
+              -153.0,
+              -25.0
+            ],
+            [
+              25.0,
+              -152.0,
+              25.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -25.0,
+              -25.0,
+              -288.0
+            ],
+            [
+              25.0,
+              25.0,
+              -287.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "component": "10 Rain canopy",
+      "budget": [
+        "B06"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -180.0,
+          -180.0,
+          155.0
+        ],
+        [
+          180.0,
+          180.0,
+          216.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Roof - grommet opening",
+          "local_bounds_mm": [
+            [
+              -180.0,
+              155.0,
+              -180.0
+            ],
+            [
+              180.0,
+              210.0,
+              180.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -180.0,
+              -180.0,
+              155.0
+            ],
+            [
+              180.0,
+              180.0,
+              210.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Drilled crown",
+          "local_bounds_mm": [
+            [
+              -40.0,
+              206.66667,
+              -40.0
+            ],
+            [
+              40.0,
+              216.0,
+              40.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -40.0,
+              -40.0,
+              206.66667
+            ],
+            [
+              40.0,
+              40.0,
+              216.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "component": "11 LED cartridge",
+      "budget": [
+        "B14"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -18.0,
+          -18.0,
+          50.0
+        ],
+        [
+          18.0,
+          18.0,
+          210.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Diffuser",
+          "local_bounds_mm": [
+            [
+              -16.0,
+              -110.0,
+              -16.0
+            ],
+            [
+              16.0,
+              0.0,
+              16.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -16.0,
+              -16.0,
+              50.0
+            ],
+            [
+              16.0,
+              16.0,
+              160.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Flanged lamp stem - cable socket",
+          "local_bounds_mm": [
+            [
+              -18.0,
+              0.0,
+              -18.0
+            ],
+            [
+              18.0,
+              50.0,
+              18.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -18.0,
+              -18.0,
+              160.0
+            ],
+            [
+              18.0,
+              18.0,
+              210.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "component": "12.1 Clear vane",
+      "budget": [
+        "B07"
+      ],
+      "assembly_bounds_mm": [
+        [
+          17.67767,
+          17.67767,
+          10.0
+        ],
+        [
+          82.73149,
+          82.73149,
+          160.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Clear impact panel - drilled",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -1.0,
+              0.0
+            ],
+            [
+              116.0,
+              1.0,
+              150.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              17.67767,
+              17.67767,
+              10.0
+            ],
+            [
+              82.73149,
+              82.73149,
+              160.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "component": "Vane 1 - pinned top channel",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          14.84924,
+          14.84924,
+          144.0
+        ],
+        [
+          85.55992,
+          85.55992,
+          191.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Roof hanger with sloped rib",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -5.0,
+              -16.0
+            ],
+            [
+              116.0,
+              5.0,
+              31.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              14.84924,
+              14.84924,
+              144.0
+            ],
+            [
+              85.55992,
+              85.55992,
+              191.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "component": "12.2 Clear vane",
+      "budget": [
+        "B07"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -82.73149,
+          17.67767,
+          10.0
+        ],
+        [
+          -17.67767,
+          82.73149,
+          160.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Clear impact panel - drilled",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -1.0,
+              0.0
+            ],
+            [
+              116.0,
+              1.0,
+              150.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -82.73149,
+              17.67767,
+              10.0
+            ],
+            [
+              -17.67767,
+              82.73149,
+              160.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "component": "Vane 2 - pinned top channel",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -85.55992,
+          14.84924,
+          144.0
+        ],
+        [
+          -14.84924,
+          85.55992,
+          191.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Roof hanger with sloped rib",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -5.0,
+              -16.0
+            ],
+            [
+              116.0,
+              5.0,
+              31.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -85.55992,
+              14.84924,
+              144.0
+            ],
+            [
+              -14.84924,
+              85.55992,
+              191.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "component": "12.3 Clear vane",
+      "budget": [
+        "B07"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -82.73149,
+          -82.73149,
+          10.0
+        ],
+        [
+          -17.67767,
+          -17.67767,
+          160.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Clear impact panel - drilled",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -1.0,
+              0.0
+            ],
+            [
+              116.0,
+              1.0,
+              150.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -82.73149,
+              -82.73149,
+              10.0
+            ],
+            [
+              -17.67767,
+              -17.67767,
+              160.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "component": "Vane 3 - pinned top channel",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -85.55992,
+          -85.55992,
+          144.0
+        ],
+        [
+          -14.84924,
+          -14.84924,
+          191.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Roof hanger with sloped rib",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -5.0,
+              -16.0
+            ],
+            [
+              116.0,
+              5.0,
+              31.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -85.55992,
+              -85.55992,
+              144.0
+            ],
+            [
+              -14.84924,
+              -14.84924,
+              191.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "component": "12.4 Clear vane",
+      "budget": [
+        "B07"
+      ],
+      "assembly_bounds_mm": [
+        [
+          17.67767,
+          -82.73149,
+          10.0
+        ],
+        [
+          82.73149,
+          -17.67767,
+          160.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Clear impact panel - drilled",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -1.0,
+              0.0
+            ],
+            [
+              116.0,
+              1.0,
+              150.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              17.67767,
+              -82.73149,
+              10.0
+            ],
+            [
+              82.73149,
+              -17.67767,
+              160.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "component": "Vane 4 - pinned top channel",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          14.84924,
+          -85.55992,
+          144.0
+        ],
+        [
+          85.55992,
+          -14.84924,
+          191.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Roof hanger with sloped rib",
+          "local_bounds_mm": [
+            [
+              26.0,
+              -5.0,
+              -16.0
+            ],
+            [
+              116.0,
+              5.0,
+              31.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              14.84924,
+              -85.55992,
+              144.0
+            ],
+            [
+              85.55992,
+              -14.84924,
+              191.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "component": "13 Lure provision - channel clip",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          49.6389,
+          36.76955,
+          129.0
+        ],
+        [
+          69.29646,
+          50.77027,
+          144.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Hook lip",
+          "local_bounds_mm": [
+            [
+              69.0,
+              -17.0,
+              -31.0
+            ],
+            [
+              81.0,
+              -1.2,
+              -16.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              49.6389,
+              36.76955,
+              129.0
+            ],
+            [
+              69.29646,
+              50.77027,
+              144.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "component": "14.1 Fixed tilt support",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -34.5,
+          -65.0,
+          246.0
+        ],
+        [
+          -29.5,
+          65.0,
+          286.20504
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Tapered support",
+          "local_bounds_mm": [
+            [
+              -65.0,
+              246.0,
+              -26.5
+            ],
+            [
+              65.0,
+              286.20504,
+              -21.5
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -34.5,
+              -65.0,
+              246.0
+            ],
+            [
+              -29.5,
+              65.0,
+              286.20504
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "component": "14.2 Fixed tilt support",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          29.5,
+          -65.0,
+          246.0
+        ],
+        [
+          34.5,
+          65.0,
+          286.20504
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Tapered support",
+          "local_bounds_mm": [
+            [
+              -65.0,
+              246.0,
+              21.5
+            ],
+            [
+              65.0,
+              286.20504,
+              26.5
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              29.5,
+              -65.0,
+              246.0
+            ],
+            [
+              34.5,
+              65.0,
+              286.20504
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "component": "Cradle - rail saddle",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -40.0,
+          -29.0,
+          241.0
+        ],
+        [
+          40.0,
+          29.0,
+          246.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Base plate",
+          "local_bounds_mm": [
+            [
+              -29.0,
+              -28.0,
+              -11.0
+            ],
+            [
+              29.0,
+              52.0,
+              -6.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -40.0,
+              -29.0,
+              241.0
+            ],
+            [
+              40.0,
+              29.0,
+              246.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "component": "15 PV module - 280 x 180",
+      "budget": [
+        "B11"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -140.0,
+          -87.9686,
+          251.70629
+        ],
+        [
+          140.0,
+          86.93332,
+          302.15742
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Module carrier",
+          "local_bounds_mm": [
+            [
+              -140.0,
+              -90.0,
+              0.0
+            ],
+            [
+              140.0,
+              90.0,
+              4.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -140.0,
+              -87.9686,
+              251.70629
+            ],
+            [
+              140.0,
+              86.93332,
+              302.15742
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Photovoltaic laminate",
+          "local_bounds_mm": [
+            [
+              -125.0,
+              -83.0,
+              4.0
+            ],
+            [
+              125.0,
+              83.0,
+              5.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -125.0,
+              -81.46594,
+              257.38172
+            ],
+            [
+              125.0,
+              79.13657,
+              301.31161
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell division 1",
+          "local_bounds_mm": [
+            [
+              -94.07,
+              -83.0,
+              5.0
+            ],
+            [
+              -93.43,
+              83.0,
+              5.13
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -94.07,
+              -81.49959,
+              258.34765
+            ],
+            [
+              -93.43,
+              78.87775,
+              301.43718
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell division 2",
+          "local_bounds_mm": [
+            [
+              -62.82,
+              -83.0,
+              5.0
+            ],
+            [
+              -62.18,
+              83.0,
+              5.13
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -62.82,
+              -81.49959,
+              258.34765
+            ],
+            [
+              -62.18,
+              78.87775,
+              301.43718
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell division 3",
+          "local_bounds_mm": [
+            [
+              -31.57,
+              -83.0,
+              5.0
+            ],
+            [
+              -30.93,
+              83.0,
+              5.13
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -31.57,
+              -81.49959,
+              258.34765
+            ],
+            [
+              -30.93,
+              78.87775,
+              301.43718
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell division 4",
+          "local_bounds_mm": [
+            [
+              -0.32,
+              -83.0,
+              5.0
+            ],
+            [
+              0.32,
+              83.0,
+              5.13
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -0.32,
+              -81.49959,
+              258.34765
+            ],
+            [
+              0.32,
+              78.87775,
+              301.43718
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell division 5",
+          "local_bounds_mm": [
+            [
+              30.93,
+              -83.0,
+              5.0
+            ],
+            [
+              31.57,
+              83.0,
+              5.13
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              30.93,
+              -81.49959,
+              258.34765
+            ],
+            [
+              31.57,
+              78.87775,
+              301.43718
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell division 6",
+          "local_bounds_mm": [
+            [
+              62.18,
+              -83.0,
+              5.0
+            ],
+            [
+              62.82,
+              83.0,
+              5.13
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              62.18,
+              -81.49959,
+              258.34765
+            ],
+            [
+              62.82,
+              78.87775,
+              301.43718
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell division 7",
+          "local_bounds_mm": [
+            [
+              93.43,
+              -83.0,
+              5.0
+            ],
+            [
+              94.07,
+              83.0,
+              5.13
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              93.43,
+              -81.49959,
+              258.34765
+            ],
+            [
+              94.07,
+              78.87775,
+              301.43718
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Bus strip 1",
+          "local_bounds_mm": [
+            [
+              -125.0,
+              -55.67333,
+              5.13
+            ],
+            [
+              125.0,
+              -54.99333,
+              5.25
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -125.0,
+              -55.13511,
+              265.54588
+            ],
+            [
+              125.0,
+              -54.44722,
+              265.83779
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Bus strip 2",
+          "local_bounds_mm": [
+            [
+              -125.0,
+              -28.00667,
+              5.13
+            ],
+            [
+              125.0,
+              -27.32667,
+              5.25
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -125.0,
+              -28.41116,
+              272.70654
+            ],
+            [
+              125.0,
+              -27.72327,
+              272.99845
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Bus strip 3",
+          "local_bounds_mm": [
+            [
+              -125.0,
+              -0.34,
+              5.13
+            ],
+            [
+              125.0,
+              0.34,
+              5.25
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -125.0,
+              -1.68721,
+              279.8672
+            ],
+            [
+              125.0,
+              -0.99933,
+              280.15911
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Bus strip 4",
+          "local_bounds_mm": [
+            [
+              -125.0,
+              27.32667,
+              5.13
+            ],
+            [
+              125.0,
+              28.00667,
+              5.25
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -125.0,
+              25.03673,
+              287.02786
+            ],
+            [
+              125.0,
+              25.72462,
+              287.31977
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Bus strip 5",
+          "local_bounds_mm": [
+            [
+              -125.0,
+              54.99333,
+              5.13
+            ],
+            [
+              125.0,
+              55.67333,
+              5.25
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -125.0,
+              51.76068,
+              294.18852
+            ],
+            [
+              125.0,
+              52.44857,
+              294.48043
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "component": "Box saddle 1",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          200.0,
+          -22.0,
+          -225.0
+        ],
+        [
+          246.0,
+          22.0,
+          -211.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Clamp block",
+          "local_bounds_mm": [
+            [
+              -20.0,
+              -22.0,
+              0.0
+            ],
+            [
+              26.0,
+              22.0,
+              14.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              200.0,
+              -22.0,
+              -225.0
+            ],
+            [
+              246.0,
+              22.0,
+              -211.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "component": "Box saddle 2",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          200.0,
+          -22.0,
+          -125.0
+        ],
+        [
+          246.0,
+          22.0,
+          -111.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Clamp block",
+          "local_bounds_mm": [
+            [
+              -20.0,
+              -22.0,
+              0.0
+            ],
+            [
+              26.0,
+              22.0,
+              14.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              200.0,
+              -22.0,
+              -125.0
+            ],
+            [
+              246.0,
+              22.0,
+              -111.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "component": "16 Controller housing",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          246.0,
+          -50.0,
+          -250.0
+        ],
+        [
+          310.0,
+          50.0,
+          -100.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Back wall",
+          "local_bounds_mm": [
+            [
+              -50.0,
+              -75.0,
+              0.0
+            ],
+            [
+              50.0,
+              75.0,
+              3.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              246.0,
+              -50.0,
+              -250.0
+            ],
+            [
+              249.0,
+              50.0,
+              -100.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Case walls - twin gland entry",
+          "local_bounds_mm": [
+            [
+              -50.0,
+              -75.0,
+              3.0
+            ],
+            [
+              50.0,
+              75.0,
+              64.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              249.0,
+              -50.0,
+              -250.0
+            ],
+            [
+              310.0,
+              50.0,
+              -100.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Screw boss 1",
+          "local_bounds_mm": [
+            [
+              -46.0,
+              -71.0,
+              3.0
+            ],
+            [
+              -36.0,
+              -61.0,
+              64.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              249.0,
+              -46.0,
+              -246.0
+            ],
+            [
+              310.0,
+              -36.0,
+              -236.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Screw boss 2",
+          "local_bounds_mm": [
+            [
+              -46.0,
+              61.0,
+              3.0
+            ],
+            [
+              -36.0,
+              71.0,
+              64.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              249.0,
+              -46.0,
+              -114.0
+            ],
+            [
+              310.0,
+              -36.0,
+              -104.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Screw boss 3",
+          "local_bounds_mm": [
+            [
+              36.0,
+              -71.0,
+              3.0
+            ],
+            [
+              46.0,
+              -61.0,
+              64.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              249.0,
+              36.0,
+              -246.0
+            ],
+            [
+              310.0,
+              46.0,
+              -236.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Screw boss 4",
+          "local_bounds_mm": [
+            [
+              36.0,
+              61.0,
+              3.0
+            ],
+            [
+              46.0,
+              71.0,
+              64.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              249.0,
+              36.0,
+              -114.0
+            ],
+            [
+              310.0,
+              46.0,
+              -104.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "component": "17 Service cover",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          310.0,
+          -50.0,
+          -250.0
+        ],
+        [
+          316.0,
+          50.0,
+          -100.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Face plate",
+          "local_bounds_mm": [
+            [
+              -50.0,
+              -75.0,
+              64.0
+            ],
+            [
+              50.0,
+              75.0,
+              70.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              310.0,
+              -50.0,
+              -250.0
+            ],
+            [
+              316.0,
+              50.0,
+              -100.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "component": "Cover fastener 1",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          299.0,
+          -45.0,
+          -245.0
+        ],
+        [
+          319.0,
+          -37.0,
+          -237.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 shank",
+          "local_bounds_mm": [
+            [
+              -2.0,
+              53.0,
+              -2.0
+            ],
+            [
+              2.0,
+              70.0,
+              2.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              299.0,
+              -43.0,
+              -243.0
+            ],
+            [
+              316.0,
+              -39.0,
+              -239.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Pan head",
+          "local_bounds_mm": [
+            [
+              -4.0,
+              70.0,
+              -4.0
+            ],
+            [
+              4.0,
+              73.0,
+              4.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              316.0,
+              -45.0,
+              -245.0
+            ],
+            [
+              319.0,
+              -37.0,
+              -237.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "component": "Cover fastener 2",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          299.0,
+          -45.0,
+          -113.0
+        ],
+        [
+          319.0,
+          -37.0,
+          -105.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 shank",
+          "local_bounds_mm": [
+            [
+              -2.0,
+              53.0,
+              -2.0
+            ],
+            [
+              2.0,
+              70.0,
+              2.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              299.0,
+              -43.0,
+              -111.0
+            ],
+            [
+              316.0,
+              -39.0,
+              -107.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Pan head",
+          "local_bounds_mm": [
+            [
+              -4.0,
+              70.0,
+              -4.0
+            ],
+            [
+              4.0,
+              73.0,
+              4.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              316.0,
+              -45.0,
+              -113.0
+            ],
+            [
+              319.0,
+              -37.0,
+              -105.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "component": "Cover fastener 3",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          299.0,
+          37.0,
+          -245.0
+        ],
+        [
+          319.0,
+          45.0,
+          -237.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 shank",
+          "local_bounds_mm": [
+            [
+              -2.0,
+              53.0,
+              -2.0
+            ],
+            [
+              2.0,
+              70.0,
+              2.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              299.0,
+              39.0,
+              -243.0
+            ],
+            [
+              316.0,
+              43.0,
+              -239.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Pan head",
+          "local_bounds_mm": [
+            [
+              -4.0,
+              70.0,
+              -4.0
+            ],
+            [
+              4.0,
+              73.0,
+              4.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              316.0,
+              37.0,
+              -245.0
+            ],
+            [
+              319.0,
+              45.0,
+              -237.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "component": "Cover fastener 4",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          299.0,
+          37.0,
+          -113.0
+        ],
+        [
+          319.0,
+          45.0,
+          -105.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 shank",
+          "local_bounds_mm": [
+            [
+              -2.0,
+              53.0,
+              -2.0
+            ],
+            [
+              2.0,
+              70.0,
+              2.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              299.0,
+              39.0,
+              -111.0
+            ],
+            [
+              316.0,
+              43.0,
+              -107.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Pan head",
+          "local_bounds_mm": [
+            [
+              -4.0,
+              70.0,
+              -4.0
+            ],
+            [
+              4.0,
+              73.0,
+              4.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              316.0,
+              37.0,
+              -113.0
+            ],
+            [
+              319.0,
+              45.0,
+              -105.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "component": "18 Control tray",
+      "budget": [
+        "B16"
+      ],
+      "assembly_bounds_mm": [
+        [
+          249.0,
+          -34.0,
+          -233.0
+        ],
+        [
+          256.0,
+          34.0,
+          -117.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Board mount",
+          "local_bounds_mm": [
+            [
+              -34.0,
+              -58.0,
+              3.0
+            ],
+            [
+              34.0,
+              58.0,
+              6.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              249.0,
+              -34.0,
+              -233.0
+            ],
+            [
+              252.0,
+              34.0,
+              -117.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell cradle",
+          "local_bounds_mm": [
+            [
+              -33.0,
+              -41.0,
+              6.0
+            ],
+            [
+              -8.0,
+              41.0,
+              10.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              252.0,
+              -33.0,
+              -216.0
+            ],
+            [
+              256.0,
+              -8.0,
+              -134.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "component": "19 Protected cell",
+      "budget": [
+        "B12"
+      ],
+      "assembly_bounds_mm": [
+        [
+          256.0,
+          -30.0,
+          -208.0
+        ],
+        [
+          276.0,
+          -10.0,
+          -142.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "19 Protected cell",
+          "local_bounds_mm": [
+            [
+              -10.0,
+              0.0,
+              -10.0
+            ],
+            [
+              10.0,
+              66.0,
+              10.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              256.0,
+              -30.0,
+              -208.0
+            ],
+            [
+              276.0,
+              -10.0,
+              -142.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "component": "20 Electronics",
+      "budget": [
+        "B13",
+        "B14",
+        "B15"
+      ],
+      "assembly_bounds_mm": [
+        [
+          252.0,
+          -23.0,
+          -210.0
+        ],
+        [
+          263.0,
+          32.0,
+          -121.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Solar charge board",
+          "local_bounds_mm": [
+            [
+              0.0,
+              10.0,
+              6.0
+            ],
+            [
+              32.0,
+              36.3,
+              8.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              252.0,
+              -0.0,
+              -165.0
+            ],
+            [
+              254.0,
+              32.0,
+              -138.7
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Charge components",
+          "local_bounds_mm": [
+            [
+              2.0,
+              12.0,
+              8.0
+            ],
+            [
+              30.0,
+              34.0,
+              14.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              254.0,
+              2.0,
+              -163.0
+            ],
+            [
+              260.0,
+              30.0,
+              -141.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Clock and LED driver",
+          "local_bounds_mm": [
+            [
+              0.0,
+              -35.0,
+              6.0
+            ],
+            [
+              32.0,
+              3.0,
+              8.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              252.0,
+              -0.0,
+              -210.0
+            ],
+            [
+              254.0,
+              32.0,
+              -172.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Driver components",
+          "local_bounds_mm": [
+            [
+              3.0,
+              -31.0,
+              8.0
+            ],
+            [
+              28.0,
+              0.0,
+              17.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              254.0,
+              3.0,
+              -206.0
+            ],
+            [
+              263.0,
+              28.0,
+              -175.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Fuse and holder",
+          "local_bounds_mm": [
+            [
+              -23.0,
+              44.0,
+              6.0
+            ],
+            [
+              23.0,
+              54.0,
+              15.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              252.0,
+              -23.0,
+              -131.0
+            ],
+            [
+              261.0,
+              23.0,
+              -121.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "component": "21 Twin cable gland",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          265.0,
+          -13.0,
+          -270.0
+        ],
+        [
+          291.0,
+          13.0,
+          -247.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Entry spigot",
+          "local_bounds_mm": [
+            [
+              -9.0,
+              0.0,
+              -9.0
+            ],
+            [
+              9.0,
+              3.0,
+              9.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              269.0,
+              -9.0,
+              -250.0
+            ],
+            [
+              287.0,
+              9.0,
+              -247.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Flange",
+          "local_bounds_mm": [
+            [
+              -13.0,
+              -6.0,
+              -13.0
+            ],
+            [
+              13.0,
+              0.0,
+              13.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              265.0,
+              -13.0,
+              -256.0
+            ],
+            [
+              291.0,
+              13.0,
+              -250.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Gland body",
+          "local_bounds_mm": [
+            [
+              -10.0,
+              -15.0,
+              -10.0
+            ],
+            [
+              10.0,
+              -6.0,
+              10.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              268.0,
+              -10.0,
+              -265.0
+            ],
+            [
+              288.0,
+              10.0,
+              -256.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Flexible tail",
+          "local_bounds_mm": [
+            [
+              -8.5,
+              -20.0,
+              -8.5
+            ],
+            [
+              8.5,
+              -15.0,
+              8.5
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              269.5,
+              -8.5,
+              -270.0
+            ],
+            [
+              286.5,
+              8.5,
+              -265.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "component": "22 Mast wireway - open face",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          210.0,
+          24.0,
+          -246.0
+        ],
+        [
+          230.0,
+          27.0,
+          216.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Spine behind cables",
+          "local_bounds_mm": [
+            [
+              -10.0,
+              43.0,
+              4.0
+            ],
+            [
+              10.0,
+              505.0,
+              7.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              210.0,
+              24.0,
+              -246.0
+            ],
+            [
+              230.0,
+              27.0,
+              216.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "component": "23 Lower cable guard - drop clip",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          210.0,
+          22.0,
+          -225.0
+        ],
+        [
+          230.0,
+          36.0,
+          -215.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Bottom saddle spacer",
+          "local_bounds_mm": [
+            [
+              -10.0,
+              22.0,
+              67.0
+            ],
+            [
+              10.0,
+              24.0,
+              77.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              210.0,
+              22.0,
+              -225.0
+            ],
+            [
+              230.0,
+              24.0,
+              -215.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Lower guide",
+          "local_bounds_mm": [
+            [
+              -10.0,
+              27.0,
+              68.0
+            ],
+            [
+              10.0,
+              36.0,
+              76.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              210.0,
+              27.0,
+              -224.0
+            ],
+            [
+              230.0,
+              36.0,
+              -216.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "component": "Funnel clamp guide",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          210.0,
+          27.0,
+          -7.0
+        ],
+        [
+          230.0,
+          36.0,
+          0.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Twin through guide",
+          "local_bounds_mm": [
+            [
+              -10.0,
+              27.0,
+              0.0
+            ],
+            [
+              10.0,
+              36.0,
+              7.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              210.0,
+              27.0,
+              -7.0
+            ],
+            [
+              230.0,
+              36.0,
+              0.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "component": "Top clamp guide",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          210.0,
+          27.0,
+          198.0
+        ],
+        [
+          230.0,
+          36.0,
+          205.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Twin through guide",
+          "local_bounds_mm": [
+            [
+              -10.0,
+              27.0,
+              -18.0
+            ],
+            [
+              10.0,
+              36.0,
+              -11.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              210.0,
+              27.0,
+              198.0
+            ],
+            [
+              230.0,
+              36.0,
+              205.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "component": "Upper gusset 1",
+      "budget": [
+        "B03"
+      ],
+      "assembly_bounds_mm": [
+        [
+          93.0,
+          -10.5,
+          177.0
+        ],
+        [
+          198.0,
+          -7.5,
+          221.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Tapered web with relief",
+          "local_bounds_mm": [
+            [
+              93.0,
+              177.0,
+              0.0
+            ],
+            [
+              198.0,
+              221.0,
+              3.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              93.0,
+              -10.5,
+              177.0
+            ],
+            [
+              198.0,
+              -7.5,
+              221.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "component": "Upper gusset 2",
+      "budget": [
+        "B03"
+      ],
+      "assembly_bounds_mm": [
+        [
+          93.0,
+          7.5,
+          177.0
+        ],
+        [
+          198.0,
+          10.5,
+          221.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Tapered web with relief",
+          "local_bounds_mm": [
+            [
+              93.0,
+              177.0,
+              0.0
+            ],
+            [
+              198.0,
+              221.0,
+              3.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              93.0,
+              7.5,
+              177.0
+            ],
+            [
+              198.0,
+              10.5,
+              221.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "component": "Crown - rail flange",
+      "budget": [
+        "B03"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -40.0,
+          -40.0,
+          216.0
+        ],
+        [
+          40.0,
+          40.0,
+          221.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Load spreader",
+          "local_bounds_mm": [
+            [
+              -40.0,
+              -40.0,
+              216.0
+            ],
+            [
+              40.0,
+              40.0,
+              221.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -40.0,
+              -40.0,
+              216.0
+            ],
+            [
+              40.0,
+              40.0,
+              221.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "component": "Lamp socket - four arm hub",
+      "budget": [
+        "B06"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -36.76955,
+          -36.76955,
+          150.0
+        ],
+        [
+          36.76955,
+          36.76955,
+          204.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Four-arm hub - side passage",
+          "local_bounds_mm": [
+            [
+              -26.0,
+              -26.0,
+              150.0
+            ],
+            [
+              26.0,
+              26.0,
+              204.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -36.76955,
+              -36.76955,
+              150.0
+            ],
+            [
+              36.76955,
+              36.76955,
+              204.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "component": "Lamp socket - mounting flange",
+      "budget": [
+        "B06"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -29.0,
+          -29.0,
+          204.0
+        ],
+        [
+          29.0,
+          29.0,
+          210.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Under-roof mounting flange",
+          "local_bounds_mm": [
+            [
+              -29.0,
+              -29.0,
+              204.0
+            ],
+            [
+              29.0,
+              29.0,
+              210.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -29.0,
+              -29.0,
+              204.0
+            ],
+            [
+              29.0,
+              29.0,
+              210.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "component": "Roof through-fastener 1",
+      "budget": [
+        "B06"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -17.8,
+          -23.8,
+          201.2
+        ],
+        [
+          -10.2,
+          -16.2,
+          223.8
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 roof fixing",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              201.2,
+              -3.8
+            ],
+            [
+              3.8,
+              223.8,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -17.8,
+              -23.8,
+              201.2
+            ],
+            [
+              -10.2,
+              -16.2,
+              223.8
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "component": "Roof through-fastener 2",
+      "budget": [
+        "B06"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -17.8,
+          16.2,
+          201.2
+        ],
+        [
+          -10.2,
+          23.8,
+          223.8
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 roof fixing",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              201.2,
+              -3.8
+            ],
+            [
+              3.8,
+              223.8,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -17.8,
+              16.2,
+              201.2
+            ],
+            [
+              -10.2,
+              23.8,
+              223.8
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "component": "Roof through-fastener 3",
+      "budget": [
+        "B06"
+      ],
+      "assembly_bounds_mm": [
+        [
+          10.2,
+          -23.8,
+          201.2
+        ],
+        [
+          17.8,
+          -16.2,
+          223.8
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 roof fixing",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              201.2,
+              -3.8
+            ],
+            [
+              3.8,
+              223.8,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              10.2,
+              -23.8,
+              201.2
+            ],
+            [
+              17.8,
+              -16.2,
+              223.8
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "component": "Roof through-fastener 4",
+      "budget": [
+        "B06"
+      ],
+      "assembly_bounds_mm": [
+        [
+          10.2,
+          16.2,
+          201.2
+        ],
+        [
+          17.8,
+          23.8,
+          223.8
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "M4 roof fixing",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              201.2,
+              -3.8
+            ],
+            [
+              3.8,
+              223.8,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              10.2,
+              16.2,
+              201.2
+            ],
+            [
+              17.8,
+              23.8,
+              223.8
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "component": "Vane 1 - cross pin 1",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          21.00107,
+          21.00107,
+          148.25
+        ],
+        [
+          35.56747,
+          35.56747,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              21.00107,
+              21.00107,
+              148.25
+            ],
+            [
+              35.56747,
+              35.56747,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "component": "Vane 1 - cross pin 2",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          64.84169,
+          64.84169,
+          148.25
+        ],
+        [
+          79.40809,
+          79.40809,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              64.84169,
+              64.84169,
+              148.25
+            ],
+            [
+              79.40809,
+              79.40809,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "component": "Vane 2 - cross pin 1",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -35.56747,
+          21.00107,
+          148.25
+        ],
+        [
+          -21.00107,
+          35.56747,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -35.56747,
+              21.00107,
+              148.25
+            ],
+            [
+              -21.00107,
+              35.56747,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "component": "Vane 2 - cross pin 2",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -79.40809,
+          64.84169,
+          148.25
+        ],
+        [
+          -64.84169,
+          79.40809,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -79.40809,
+              64.84169,
+              148.25
+            ],
+            [
+              -64.84169,
+              79.40809,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "component": "Vane 3 - cross pin 1",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -35.56747,
+          -35.56747,
+          148.25
+        ],
+        [
+          -21.00107,
+          -21.00107,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -35.56747,
+              -35.56747,
+              148.25
+            ],
+            [
+              -21.00107,
+              -21.00107,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "component": "Vane 3 - cross pin 2",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -79.40809,
+          -79.40809,
+          148.25
+        ],
+        [
+          -64.84169,
+          -64.84169,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -79.40809,
+              -79.40809,
+              148.25
+            ],
+            [
+              -64.84169,
+              -64.84169,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "component": "Vane 4 - cross pin 1",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          21.00107,
+          -35.56747,
+          148.25
+        ],
+        [
+          35.56747,
+          -21.00107,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              21.00107,
+              -35.56747,
+              148.25
+            ],
+            [
+              35.56747,
+              -21.00107,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "component": "Vane 4 - cross pin 2",
+      "budget": [
+        "B08"
+      ],
+      "assembly_bounds_mm": [
+        [
+          64.84169,
+          -79.40809,
+          148.25
+        ],
+        [
+          79.40809,
+          -64.84169,
+          155.75
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Panel through-pin",
+          "local_bounds_mm": [
+            [
+              -3.75,
+              -7.0,
+              -3.75
+            ],
+            [
+              3.75,
+              7.0,
+              3.75
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              64.84169,
+              -79.40809,
+              148.25
+            ],
+            [
+              79.40809,
+              -64.84169,
+              155.75
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "component": "Solar rack - perimeter frame",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -138.0,
+          -73.41036,
+          249.5342
+        ],
+        [
+          138.0,
+          74.96328,
+          294.67025
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Open solar rack",
+          "local_bounds_mm": [
+            [
+              -138.0,
+              -76.0,
+              -6.0
+            ],
+            [
+              138.0,
+              76.0,
+              0.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -138.0,
+              -73.41036,
+              249.5342
+            ],
+            [
+              138.0,
+              74.96328,
+              294.67025
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "component": "PV frame fastener 1",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -135.8,
+          -66.06382,
+          249.71358
+        ],
+        [
+          -128.2,
+          -55.1252,
+          265.74337
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Through fastener",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              -8.4,
+              -3.8
+            ],
+            [
+              3.8,
+              6.4,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -135.8,
+              -66.06382,
+              249.71358
+            ],
+            [
+              -128.2,
+              -55.1252,
+              265.74337
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "component": "PV frame fastener 2",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          -135.8,
+          55.64284,
+          282.32478
+        ],
+        [
+          -128.2,
+          66.58146,
+          298.35457
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Through fastener",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              -8.4,
+              -3.8
+            ],
+            [
+              3.8,
+              6.4,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              -135.8,
+              55.64284,
+              282.32478
+            ],
+            [
+              -128.2,
+              66.58146,
+              298.35457
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "component": "PV frame fastener 3",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          128.2,
+          -66.06382,
+          249.71358
+        ],
+        [
+          135.8,
+          -55.1252,
+          265.74337
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Through fastener",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              -8.4,
+              -3.8
+            ],
+            [
+              3.8,
+              6.4,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              128.2,
+              -66.06382,
+              249.71358
+            ],
+            [
+              135.8,
+              -55.1252,
+              265.74337
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "component": "PV frame fastener 4",
+      "budget": [
+        "B05"
+      ],
+      "assembly_bounds_mm": [
+        [
+          128.2,
+          55.64284,
+          282.32478
+        ],
+        [
+          135.8,
+          66.58146,
+          298.35457
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Through fastener",
+          "local_bounds_mm": [
+            [
+              -3.8,
+              -8.4,
+              -3.8
+            ],
+            [
+              3.8,
+              6.4,
+              3.8
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              128.2,
+              55.64284,
+              282.32478
+            ],
+            [
+              135.8,
+              66.58146,
+              298.35457
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "component": "24 Rail wire clips",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          104.0,
+          12.5,
+          221.0
+        ],
+        [
+          183.0,
+          36.0,
+          241.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Outer rail clip",
+          "local_bounds_mm": [
+            [
+              104.0,
+              12.5,
+              221.0
+            ],
+            [
+              112.0,
+              36.0,
+              241.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              104.0,
+              12.5,
+              221.0
+            ],
+            [
+              112.0,
+              36.0,
+              241.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Inner rail clip",
+          "local_bounds_mm": [
+            [
+              175.0,
+              12.5,
+              221.0
+            ],
+            [
+              183.0,
+              36.0,
+              241.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              175.0,
+              12.5,
+              221.0
+            ],
+            [
+              183.0,
+              36.0,
+              241.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "component": "25 Mast wire clips",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          210.0,
+          27.0,
+          -109.0
+        ],
+        [
+          230.0,
+          36.0,
+          106.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Intermediate guide 1",
+          "local_bounds_mm": [
+            [
+              210.0,
+              27.0,
+              99.0
+            ],
+            [
+              230.0,
+              36.0,
+              106.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              210.0,
+              27.0,
+              99.0
+            ],
+            [
+              230.0,
+              36.0,
+              106.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Intermediate guide 2",
+          "local_bounds_mm": [
+            [
+              210.0,
+              27.0,
+              -109.0
+            ],
+            [
+              230.0,
+              36.0,
+              -102.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              210.0,
+              27.0,
+              -109.0
+            ],
+            [
+              230.0,
+              36.0,
+              -102.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "component": "26 PV junction box",
+      "budget": [
+        "B11"
+      ],
+      "assembly_bounds_mm": [
+        [
+          56.0,
+          21.0,
+          267.0
+        ],
+        [
+          78.0,
+          41.0,
+          285.98592
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "PV terminal housing",
+          "local_bounds_mm": [
+            [
+              21.0,
+              267.0,
+              0.0
+            ],
+            [
+              41.0,
+              285.98592,
+              22.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              56.0,
+              21.0,
+              267.0
+            ],
+            [
+              78.0,
+              41.0,
+              285.98592
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "component": "26.1 Solar outlet",
+      "budget": [
+        "B11"
+      ],
+      "assembly_bounds_mm": [
+        [
+          60.5,
+          24.5,
+          260.0
+        ],
+        [
+          73.5,
+          37.5,
+          267.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "PV outlet shoulder",
+          "local_bounds_mm": [
+            [
+              -6.5,
+              -6.5,
+              264.0
+            ],
+            [
+              6.5,
+              6.5,
+              267.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              60.5,
+              24.5,
+              264.0
+            ],
+            [
+              73.5,
+              37.5,
+              267.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "PV outlet boot",
+          "local_bounds_mm": [
+            [
+              -5.0,
+              -5.0,
+              260.0
+            ],
+            [
+              5.0,
+              5.0,
+              264.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              62.0,
+              26.0,
+              260.0
+            ],
+            [
+              72.0,
+              36.0,
+              264.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "component": "26.2 Canopy grommet",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          71.7,
+          -6.3,
+          188.0
+        ],
+        [
+          84.3,
+          6.3,
+          200.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Barrel",
+          "local_bounds_mm": [
+            [
+              -4.2,
+              -4.2,
+              190.0
+            ],
+            [
+              4.2,
+              4.2,
+              198.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              73.8,
+              -4.2,
+              190.0
+            ],
+            [
+              82.2,
+              4.2,
+              198.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Weather lip",
+          "local_bounds_mm": [
+            [
+              -6.3,
+              -6.3,
+              198.0
+            ],
+            [
+              6.3,
+              6.3,
+              200.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              71.7,
+              -6.3,
+              198.0
+            ],
+            [
+              84.3,
+              6.3,
+              200.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Inner lip",
+          "local_bounds_mm": [
+            [
+              -6.3,
+              -6.3,
+              188.0
+            ],
+            [
+              6.3,
+              6.3,
+              190.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              71.7,
+              -6.3,
+              188.0
+            ],
+            [
+              84.3,
+              6.3,
+              190.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "component": "27 Solar cable - orange",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          64.5,
+          -2.5,
+          -290.5
+        ],
+        [
+          276.5,
+          33.5,
+          260.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Solar paired jacket",
+          "local_bounds_mm": [
+            [
+              64.5,
+              -2.5,
+              -290.5
+            ],
+            [
+              276.5,
+              33.5,
+              260.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              64.5,
+              -2.5,
+              -290.5
+            ],
+            [
+              276.5,
+              33.5,
+              260.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "component": "28 LED cable - blue",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          9.0,
+          -2.5,
+          -300.5
+        ],
+        [
+          284.5,
+          33.5,
+          229.5
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "LED paired jacket",
+          "local_bounds_mm": [
+            [
+              9.0,
+              -2.5,
+              -300.5
+            ],
+            [
+              284.5,
+              33.5,
+              229.5
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              9.0,
+              -2.5,
+              -300.5
+            ],
+            [
+              284.5,
+              33.5,
+              229.5
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "component": "29 Cable terminations",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          270.5,
+          -5.0,
+          -229.0
+        ],
+        [
+          285.5,
+          5.0,
+          -220.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "PV plug",
+          "local_bounds_mm": [
+            [
+              270.5,
+              -5.0,
+              -229.0
+            ],
+            [
+              277.5,
+              5.0,
+              -220.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              270.5,
+              -5.0,
+              -229.0
+            ],
+            [
+              277.5,
+              5.0,
+              -220.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "LED plug",
+          "local_bounds_mm": [
+            [
+              278.5,
+              -5.0,
+              -229.0
+            ],
+            [
+              285.5,
+              5.0,
+              -220.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              278.5,
+              -5.0,
+              -229.0
+            ],
+            [
+              285.5,
+              5.0,
+              -220.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "component": "30 Cell terminal pads",
+      "budget": [
+        "B12"
+      ],
+      "assembly_bounds_mm": [
+        [
+          260.0,
+          -26.0,
+          -210.0
+        ],
+        [
+          272.0,
+          -14.0,
+          -140.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Positive pad",
+          "local_bounds_mm": [
+            [
+              -5.0,
+              -5.0,
+              -142.0
+            ],
+            [
+              5.0,
+              5.0,
+              -140.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              261.0,
+              -25.0,
+              -142.0
+            ],
+            [
+              271.0,
+              -15.0,
+              -140.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Negative pad",
+          "local_bounds_mm": [
+            [
+              -6.0,
+              -6.0,
+              -210.0
+            ],
+            [
+              6.0,
+              6.0,
+              -208.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              260.0,
+              -26.0,
+              -210.0
+            ],
+            [
+              272.0,
+              -14.0,
+              -208.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "component": "31 PV input leads",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          260.0,
+          -3.3,
+          -220.0
+        ],
+        [
+          275.0,
+          29.0,
+          -147.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "PV supply",
+          "local_bounds_mm": [
+            [
+              260.0,
+              1.3,
+              -220.0
+            ],
+            [
+              275.0,
+              29.0,
+              -147.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              260.0,
+              1.3,
+              -220.0
+            ],
+            [
+              275.0,
+              29.0,
+              -147.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "PV return",
+          "local_bounds_mm": [
+            [
+              260.0,
+              -3.3,
+              -220.0
+            ],
+            [
+              275.0,
+              25.0,
+              -154.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              260.0,
+              -3.3,
+              -220.0
+            ],
+            [
+              275.0,
+              25.0,
+              -154.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "component": "32 Light output leads",
+      "budget": [
+        "B17"
+      ],
+      "assembly_bounds_mm": [
+        [
+          263.0,
+          -3.3,
+          -220.0
+        ],
+        [
+          283.0,
+          20.0,
+          -190.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "LED supply",
+          "local_bounds_mm": [
+            [
+              263.0,
+              1.3,
+              -220.0
+            ],
+            [
+              283.0,
+              11.0,
+              -197.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              263.0,
+              1.3,
+              -220.0
+            ],
+            [
+              283.0,
+              11.0,
+              -197.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "LED return",
+          "local_bounds_mm": [
+            [
+              263.0,
+              -3.3,
+              -220.0
+            ],
+            [
+              283.0,
+              20.0,
+              -190.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              263.0,
+              -3.3,
+              -220.0
+            ],
+            [
+              283.0,
+              20.0,
+              -190.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "component": "33 Fused battery harness",
+      "budget": [
+        "B15"
+      ],
+      "assembly_bounds_mm": [
+        [
+          259.0,
+          -24.0,
+          -223.0
+        ],
+        [
+          270.0,
+          16.0,
+          -125.0
+        ]
+      ],
+      "bodies": [
+        {
+          "name": "Cell to fuse",
+          "local_bounds_mm": [
+            [
+              261.0,
+              -21.0,
+              -140.0
+            ],
+            [
+              267.0,
+              -19.0,
+              -125.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              261.0,
+              -21.0,
+              -140.0
+            ],
+            [
+              267.0,
+              -19.0,
+              -125.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Fuse to charger",
+          "local_bounds_mm": [
+            [
+              260.0,
+              5.0,
+              -149.0
+            ],
+            [
+              267.0,
+              7.0,
+              -125.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              260.0,
+              5.0,
+              -149.0
+            ],
+            [
+              267.0,
+              7.0,
+              -125.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Fuse to driver",
+          "local_bounds_mm": [
+            [
+              261.0,
+              14.0,
+              -183.0
+            ],
+            [
+              270.0,
+              16.0,
+              -125.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              261.0,
+              14.0,
+              -183.0
+            ],
+            [
+              270.0,
+              16.0,
+              -125.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell return to charger",
+          "local_bounds_mm": [
+            [
+              259.0,
+              -24.0,
+              -223.0
+            ],
+            [
+              267.0,
+              7.0,
+              -156.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              259.0,
+              -24.0,
+              -223.0
+            ],
+            [
+              267.0,
+              7.0,
+              -156.0
+            ]
+          ],
+          "solid": true
+        },
+        {
+          "name": "Cell return to driver",
+          "local_bounds_mm": [
+            [
+              263.0,
+              -18.0,
+              -218.0
+            ],
+            [
+              267.0,
+              5.5,
+              -196.0
+            ]
+          ],
+          "assembly_bounds_mm": [
+            [
+              263.0,
+              -18.0,
+              -218.0
+            ],
+            [
+              267.0,
+              5.5,
+              -196.0
+            ]
+          ],
+          "solid": true
+        }
+      ]
+    }
+  ]
+}
